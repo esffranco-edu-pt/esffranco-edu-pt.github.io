@@ -283,7 +283,7 @@
 </head>
 <body>
   <main class="portal-scene">
-    <img id="siteBackground" src="fundo do site.png" alt="Fundo do portal" class="bg-image">
+    <img id="siteBackground" src="background_site.png" alt="Fundo do portal" class="bg-image">
 
     <div class="left-bar-overlay"></div>
     <div class="title-overlay"></div>
@@ -295,7 +295,7 @@
 
     <section class="login-card" aria-label="Formulário de início de sessão">
       <img
-        src="caixa com (inicie sessao na conta de aluno).png"
+        src="Login.png"
         alt="Inicie sessão com a sua conta de aluno"
         class="card-img"
       >
@@ -324,7 +324,7 @@
         <div id="errorMessage" style="color: red; font-size: 0.8rem; margin-top: 10px; text-align: center; line-height: 1.4; min-height: 4em; margin-bottom: 10px; padding: 5px;"></div>
 
         <button type="submit" class="enter-button" aria-label="ENTRAR">
-          <img src="botão entrar.png" alt="ENTRAR" class="btn-enter-img">
+          <img src="join.png" alt="ENTRAR" class="btn-enter-img">
         </button>
 
         <button type="button" id="recoverBtn" class="recover-link">
@@ -350,7 +350,7 @@
       document.body.classList.toggle("mobile-mode", useMobile);
       document.body.classList.toggle("landscape-mode", !useMobile);
 
-      const targetBackground = useMobile ? "fundo do site mobile.jpg" : "fundo do site.png";
+      const targetBackground = useMobile ? "background_mobile.jpg" : "background_site.png";
       if (!siteBackground.getAttribute("src").endsWith(targetBackground)) {
         siteBackground.src = targetBackground;
       }
